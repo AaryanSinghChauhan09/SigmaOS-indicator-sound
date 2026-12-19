@@ -1,6 +1,6 @@
 ---
 name: sigmaos-indicator-sound-maintenance
-description: Maintain SigmaOS-indicator-sound (system): Sound indicator (volume, output switch)
+description: "Maintain SigmaOS-indicator-sound (system): Sound indicator (volume, output switch)"
 ---
 
 # SigmaOS-indicator-sound Maintenance & Parity Skill
