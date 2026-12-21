@@ -5,6 +5,10 @@
 - **Implementation:** Rust crate — 2 source file(s), ~253 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated**
+
 ## Build & Test
 
 ```sh
