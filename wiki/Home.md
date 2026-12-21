@@ -4,7 +4,7 @@ Sound indicator (volume, output switch)
 
 ## Overview
 
-`SigmaOS-indicator-sound` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-indicator-sound` — Sound indicator (volume, output switch). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
