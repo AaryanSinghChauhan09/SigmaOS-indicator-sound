@@ -9,3 +9,6 @@ upstream_inspirations = ['https://github.com/linuxmint/indicator-sound']
 canonical = "SigmaOS-indicator-sound"
 aliases = ["SigmaOS-indicator-sound2"]
 status = "consolidated"
+
+[maturity]
+status = "implemented"
