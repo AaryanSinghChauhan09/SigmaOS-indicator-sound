@@ -8,8 +8,8 @@
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-indicator-sound` · Version `0.1.0` · Kind `indicator_sound` · Category `Desktop/UI`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Not recorded in COMPONENT.toml
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Test Evidence:** Inline unit tests in src/
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Rust` (`Cargo.toml`, `Makefile`)
 - **Codebase Footprint:** 2 source file(s), 245 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Missing `#![forbid(unsafe_code)]`
