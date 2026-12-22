@@ -3,6 +3,6 @@ name = "sigmaos_indicator_sound"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS indicator-sound component"
+description = "Sound indicator (volume, output switch)"
 
 [dependencies]
