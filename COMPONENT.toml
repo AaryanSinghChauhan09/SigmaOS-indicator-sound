@@ -11,4 +11,4 @@ aliases = ["SigmaOS-indicator-sound2"]
 status = "consolidated"
 
 [maturity]
-status = "implemented"
+status = "Implemented"
