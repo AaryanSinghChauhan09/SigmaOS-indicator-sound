@@ -1,9 +1,9 @@
 # SigmaOS-indicator-sound
 
 - **Description:** Sound indicator (volume, output switch)
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~253 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 
 ## Status
 
@@ -19,7 +19,7 @@ cargo run --release --
 
 ## What's next
 
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
